@@ -1,0 +1,41 @@
+{
+  "name": "exercicio-qualidade-codigo",
+  "version": "1.0.0",
+  "description": "10 exemplos comparativos de código de má qualidade vs código de boa qualidade",
+  "main": "index.js",
+  "scripts": {
+    "example:01": "ts-node 01-legibilidade/bom.ts",
+    "example:02": "ts-node 02-documentacao/bom.ts",
+    "example:03": "ts-node 03-padronizacao/bom.ts",
+    "example:04": "ts-node 04-reutilizacao/bom.ts",
+    "example:05": "ts-node 05-manutenibilidade/bom.ts",
+    "example:06": "ts-node 06-robustez/bom.ts",
+    "example:07": "ts-node 07-testabilidade/bom.ts",
+    "example:08": "ts-node 08-eficiencia/bom.ts",
+    "example:09": "ts-node 09-escalabilidade/bom.ts",
+    "example:10": "ts-node 10-seguranca/bom.ts",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts"
+  },
+  "keywords": [
+    "clean-code",
+    "qualidade-de-codigo",
+    "typescript",
+    "best-practices",
+    "solid-principles"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "axios": "^1.6.0"
+  }
+}
